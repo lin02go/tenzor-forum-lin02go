@@ -1,0 +1,12 @@
+*.exe
+/log/
+tmp
+static
+.env
+!.env.example
+.local/
+**/log/
+.idea
+log.json
+bin
+/.vscode
